@@ -310,7 +310,7 @@ require_once $gU.'index.gz';?>
       </section>
     </section>
   </main>
-   <a href="https://wa.me/34919932710?text=Hola%2C%20me%20gustar%C3%ADa%20obtener%20informaci%C3%B3n%20sobre%20Enigma%20Madrid" target="_blank" class="whatsapp"><img src="assets/svg/whatsapp.svg" alt="WhatsApp" /></a>
+   <a href="https://wa.me/34919932710?text=Hola%2C%20me%20gustar%C3%ADa%20obtener%20informaci%C3%B3n%20sobre%20Enigma%20Madrid" target="_blank" class="whatsapp"><img src="assets/svg/whatsapp.svg"  loading="lazy" alt="WhatsApp" /></a>
   <footer class="footer">
     <div class="footer-naranja">
       <div class="footer-texto">
@@ -321,7 +321,7 @@ require_once $gU.'index.gz';?>
       </div>
       <div class="footer-iconos">
         <a href="https://www.tripadvisor.es/Attraction_Review-g187514-d9752255-Reviews-Juego_Enigma-Madrid.html"
-          target="_blank"><img src="assets/svg/tripadvisor.svg" alt="Tripadvisor" /></a>
+          target="_blank"><img src="assets/svg/tripadvisor.svg" loading="lazy" alt="Tripadvisor" /></a>
         <a href="https://www.instagram.com/juegoenigma/" target="_blank"><img src="assets/svg/instagram.svg"
             alt="Instagram" /></a>
       </div>
