@@ -708,14 +708,15 @@ p {
 }
 .footer-negro {
   display: flex;
+  justify-content: space-evenly;
+  align-items: center;
   background-color: black;
-  gap: 70px;
   padding: 6px 6px;
 }
 .footer-negro a {
   text-decoration: none;
   color: white;
-  margin-left: 80px;
+  margin: 0;
   white-space: nowrap;
 }
 .panel-madrid-modal {
@@ -1872,11 +1873,9 @@ p {
   }
   .footer-negro {
     display: flex;
+    justify-content: space-evenly;
     background-color: black;
-    padding: 0;
     width: 100%;
-    gap: 2em;
-    padding: 0 3em;
     height: 24px;
     align-items: center;
   }
@@ -2003,11 +2002,9 @@ p {
   }
   .footer-negro {
     display: flex;
+    justify-content: space-evenly;
     background-color: black;
-    padding: 0;
     width: 100%;
-    gap: 2em;
-    padding: 0 3em;
     height: 24px;
     align-items: center;
   }
